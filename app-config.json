@@ -1,0 +1,89 @@
+{
+  "AppInfo": {
+    "PID": null,
+    "Name": "YESBM-APP4",
+    "Description": "",
+    "Version": "1.0.0",
+    "InstallDate": "2026-01-13 10:04:29",
+    "UpdateDate": "2026-01-13 10:04:29",
+    "ServiceName": "YESBM-APP4",
+    "IIS_SiteName": null
+  },
+  "SubAppInfo": [
+    {
+      "IsAppActive": true,
+      "EnvVarible": {
+        "PORT": "25288",
+        "SERVER_URL": "",
+        "DOTNETSERVER_URL": ""
+      },
+      "PORT": [
+        25288
+      ],
+      "CmdString": null,
+      "CmdName": "Dotnet",
+      "CmdArg": " YES-BM.dll --urls=\"http://localhost:25288\" ",
+      "HttpUrl": [
+        "http://localhost:25288"
+      ],
+      "IisUrl": null,
+      "Iis": false,
+      "Nginx": false,
+      "CurrentDir": "D:\\Govind\\yes_bm_install_testing\\installer test\\YESBM-APP4\\YESBM-API",
+      "AppId": "50001",
+      "OwnMemoryMappedFile": null,
+      "NginxMemoryMappedFile": null,
+      "FirewallRule_inbound": false
+    },
+    {
+      "IsAppActive": true,
+      "EnvVarible": {
+        "PORT": "25289",
+        "SERVER_URL": "http://localhost:25289/yesbmnode",
+        "DOTNETSERVER_URL": "http://localhost:25288"
+      },
+      "PORT": [
+        25289
+      ],
+      "CmdString": null,
+      "CmdName": "Node",
+      "CmdArg": " --max-old-space-size=4096 Index.js ",
+      "HttpUrl": [
+        "http://localhost:25289"
+      ],
+      "IisUrl": null,
+      "Iis": false,
+      "Nginx": true,
+      "CurrentDir": "D:\\Govind\\yes_bm_install_testing\\installer test\\YESBM-APP4\\YESBM-INV",
+      "AppId": "50002",
+      "OwnMemoryMappedFile": null,
+      "NginxMemoryMappedFile": null,
+      "FirewallRule_inbound": false
+    },
+    {
+      "IsAppActive": true,
+      "EnvVarible": {
+        "PORT": "25289",
+        "SERVER_URL": "http://localhost:25289/yesbmnode",
+        "DOTNETSERVER_URL": "http://localhost:25288"
+      },
+      "PORT": [
+        25289
+      ],
+      "CmdString": null,
+      "CmdName": "DataSynConsoleApp.exe",
+      "CmdArg": "",
+      "HttpUrl": [
+        "http://localhost:25289"
+      ],
+      "IisUrl": null,
+      "Iis": false,
+      "Nginx": true,
+      "CurrentDir": "D:\\Govind\\yes_bm_install_testing\\installer test\\YESBM-APP4\\YESBM-DATA-SYNC",
+      "AppId": "50006",
+      "OwnMemoryMappedFile": null,
+      "NginxMemoryMappedFile": null,
+      "FirewallRule_inbound": false
+    }
+  ]
+}
